@@ -1,1 +1,3 @@
-Welcome to the OrangeLib wiki!
+## Table of Contents
+
+- Documentation
