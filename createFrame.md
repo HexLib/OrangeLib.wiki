@@ -2,12 +2,12 @@ package orangelib.lib.window
 
 
 
-createFrame(String name)
+`createFrame(String name)`
 
 Creates a new JFrame with the title specified.
 
 
 
-createFrame()
+`createFrame()`
 
 Creates a new JFrame without a title.
